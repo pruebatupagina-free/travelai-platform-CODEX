@@ -1,0 +1,103 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Itinerarios | TravelAI Platform CODEX</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;700&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="../style.css">
+</head>
+<body class="app-body">
+  <div class="app-shell">
+    <header class="app-topbar">
+      <div class="brand-lockup">
+        <span class="brand-badge">TravelAI Platform</span>
+        <span class="brand-version">Generador de itinerarios</span>
+      </div>
+      <a href="./dashboard.html" class="secondary-button">Ir al dashboard</a>
+    </header>
+
+    <div class="app-layout">
+      <aside class="sidebar">
+        <div class="brand-mark">TravelAI CODEX</div>
+        <nav class="sidebar-nav">
+          <a href="./dashboard.html">Dashboard</a>
+          <a href="./chatbot.html">Chatbot IA</a>
+          <a href="./itinerario.html" class="active">Itinerarios</a>
+          <a href="./crm.html">CRM</a>
+          <a href="../index.html">Landing</a>
+        </nav>
+      </aside>
+
+      <main class="content-grid">
+        <section class="panel">
+          <div class="panel-header">
+            <div>
+              <h2>Crear itinerario</h2>
+              <p class="panel-subtitle">La demo genera una propuesta usando IA real o una respuesta mock si no hay clave.</p>
+            </div>
+          </div>
+
+          <form id="itineraryForm" class="itinerary-form">
+            <div class="form-grid">
+              <div class="field-group">
+                <label for="destino">Destino</label>
+                <input id="destino" name="destino" type="text" placeholder="Ej. Japón">
+              </div>
+              <div class="field-group">
+                <label for="fechaIda">Fecha de ida</label>
+                <input id="fechaIda" name="fechaIda" type="date">
+              </div>
+              <div class="field-group">
+                <label for="fechaVuelta">Fecha de vuelta</label>
+                <input id="fechaVuelta" name="fechaVuelta" type="date">
+              </div>
+              <div class="field-group">
+                <label for="presupuesto">Presupuesto</label>
+                <input id="presupuesto" name="presupuesto" type="text" placeholder="Ej. USD 4,000">
+              </div>
+              <div class="field-group">
+                <label for="personas"># personas</label>
+                <input id="personas" name="personas" type="number" min="1" value="2">
+              </div>
+              <div class="field-group">
+                <label for="tipoViaje">Tipo de viaje</label>
+                <select id="tipoViaje" name="tipoViaje">
+                  <option>Romántico</option>
+                  <option>Familiar</option>
+                  <option>Aventura</option>
+                  <option>Lujo</option>
+                  <option>Corporativo</option>
+                </select>
+              </div>
+            </div>
+            <div class="form-actions">
+              <button type="submit" class="action-button">Generar itinerario</button>
+              <button type="button" id="copyItinerary" class="ghost-button">Copiar itinerario</button>
+              <button type="button" id="downloadPdf" class="ghost-button">Descargar PDF</button>
+            </div>
+          </form>
+        </section>
+
+        <section class="itinerary-output">
+          <div class="panel-header">
+            <div>
+              <h2>Resultado</h2>
+              <p class="panel-subtitle">Salida día a día con actividades, hoteles sugeridos y tips.</p>
+            </div>
+          </div>
+          <div id="itineraryResult" class="empty-output">
+            Completa el formulario para generar un itinerario.
+          </div>
+        </section>
+      </main>
+    </div>
+  </div>
+  <script src="./shared.js"></script>
+  <script>
+    window.TravelAIDemo.initItinerary();
+  </script>
+</body>
+</html>

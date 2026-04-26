@@ -1,0 +1,155 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Dashboard | TravelAI Platform CODEX</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;700&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="../style.css">
+  <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+</head>
+<body class="app-body">
+  <div class="app-shell">
+    <header class="app-topbar">
+      <div class="brand-lockup">
+        <span class="brand-badge">TravelAI Platform</span>
+        <span class="brand-version">Demo dashboard</span>
+      </div>
+      <a href="../index.html" class="secondary-button">Volver al sitio</a>
+    </header>
+
+    <div class="app-layout">
+      <aside class="sidebar">
+        <div class="brand-mark">TravelAI CODEX</div>
+        <nav class="sidebar-nav">
+          <a href="./dashboard.html" class="active">Dashboard</a>
+          <a href="./chatbot.html">Chatbot IA</a>
+          <a href="./itinerario.html">Itinerarios</a>
+          <a href="./crm.html">CRM</a>
+          <a href="./dashboard.html#configuracion">Configuración</a>
+        </nav>
+        <div class="sidebar-note">
+          <strong>Modo demo</strong>
+          <p>Los datos son mock y están listos para presentar o extender con backend real.</p>
+        </div>
+      </aside>
+
+      <main class="content-stack">
+        <section class="metrics-grid">
+          <article class="metric-card">
+            <strong>Consultas hoy</strong>
+            <div class="metric-value">47</div>
+            <span class="metric-trend">+18% vs ayer</span>
+          </article>
+          <article class="metric-card">
+            <strong>Itinerarios generados</strong>
+            <div class="metric-value">12</div>
+            <span class="metric-trend">+7 esta semana</span>
+          </article>
+          <article class="metric-card">
+            <strong>Leads activos</strong>
+            <div class="metric-value">89</div>
+            <span class="metric-trend">23 en seguimiento</span>
+          </article>
+          <article class="metric-card">
+            <strong>Tasa de conversión</strong>
+            <div class="metric-value">34%</div>
+            <span class="metric-trend">+4.6 pts este mes</span>
+          </article>
+        </section>
+
+        <section class="dashboard-grid">
+          <div class="chart-panel">
+            <div class="panel-header">
+              <div>
+                <h2>Consultas de la semana</h2>
+                <p class="panel-subtitle">Actividad entrante por día</p>
+              </div>
+            </div>
+            <canvas id="weeklyChart" height="140"></canvas>
+          </div>
+
+          <div class="panel" id="configuracion">
+            <div class="panel-header">
+              <div>
+                <h2>Estado operativo</h2>
+                <p class="panel-subtitle">Resumen rápido del equipo</p>
+              </div>
+            </div>
+            <div class="mini-card">
+              <span>Chatbot IA</span>
+              <strong>Activo</strong>
+            </div>
+            <div class="mini-card accent">
+              <span>Cotizaciones pendientes</span>
+              <strong>8</strong>
+            </div>
+            <div class="mini-card">
+              <span>Tiempo promedio de respuesta</span>
+              <strong>2m 14s</strong>
+            </div>
+          </div>
+        </section>
+
+        <section class="table-panel">
+          <div class="panel-header">
+            <div>
+              <h2>Últimas consultas</h2>
+              <p class="panel-subtitle">Actividad reciente del canal comercial</p>
+            </div>
+          </div>
+          <div class="table-wrapper">
+            <table>
+              <thead>
+                <tr>
+                  <th>Cliente</th>
+                  <th>Destino</th>
+                  <th>Canal</th>
+                  <th>Presupuesto</th>
+                  <th>Estado</th>
+                </tr>
+              </thead>
+              <tbody>
+                <tr>
+                  <td>María Pérez</td>
+                  <td>Japón</td>
+                  <td>WhatsApp</td>
+                  <td>$4,200</td>
+                  <td><span class="status-badge hot">Cotizando</span></td>
+                </tr>
+                <tr>
+                  <td>Carlos Méndez</td>
+                  <td>Cartagena</td>
+                  <td>Instagram</td>
+                  <td>$1,600</td>
+                  <td><span class="status-badge warm">Seguimiento</span></td>
+                </tr>
+                <tr>
+                  <td>Lucía Torres</td>
+                  <td>Madrid</td>
+                  <td>Web</td>
+                  <td>$2,800</td>
+                  <td><span class="status-badge new">Nuevo</span></td>
+                </tr>
+                <tr>
+                  <td>Jorge Ruiz</td>
+                  <td>Cancún</td>
+                  <td>WhatsApp</td>
+                  <td>$980</td>
+                  <td><span class="status-badge warm">Seguimiento</span></td>
+                </tr>
+              </tbody>
+            </table>
+          </div>
+        </section>
+      </main>
+    </div>
+  </div>
+  <script src="./shared.js"></script>
+  <script>
+    window.TravelAIDemo.initDashboardChart();
+  </script>
+</body>
+</html>

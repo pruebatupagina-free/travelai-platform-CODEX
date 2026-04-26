@@ -1,0 +1,112 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>CRM | TravelAI Platform CODEX</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;700&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="../style.css">
+</head>
+<body class="app-body">
+  <div class="app-shell">
+    <header class="app-topbar">
+      <div class="brand-lockup">
+        <span class="brand-badge">TravelAI Platform</span>
+        <span class="brand-version">CRM visual</span>
+      </div>
+      <button id="addLead" class="action-button" type="button">Agregar lead</button>
+    </header>
+
+    <div class="app-layout">
+      <aside class="sidebar">
+        <div class="brand-mark">TravelAI CODEX</div>
+        <nav class="sidebar-nav">
+          <a href="./dashboard.html">Dashboard</a>
+          <a href="./chatbot.html">Chatbot IA</a>
+          <a href="./itinerario.html">Itinerarios</a>
+          <a href="./crm.html" class="active">CRM</a>
+          <a href="../index.html">Landing</a>
+        </nav>
+      </aside>
+
+      <main class="content-stack">
+        <section class="panel">
+          <div class="panel-header">
+            <div>
+              <h2>Pipeline comercial</h2>
+              <p class="panel-subtitle">Arrastra cada lead entre columnas para simular seguimiento de ventas.</p>
+            </div>
+          </div>
+          <div class="kanban-board">
+            <article class="kanban-column" data-column="Nuevo Lead">
+              <h3>Nuevo Lead</h3>
+              <div class="kanban-list">
+                <div class="kanban-card" draggable="true">
+                  <span class="kanban-tag">Nuevo</span>
+                  <h4>Sofía Álvarez</h4>
+                  <p>Destino: Roma</p>
+                  <p>Presupuesto: $2,300</p>
+                </div>
+                <div class="kanban-card" draggable="true">
+                  <span class="kanban-tag">Nuevo</span>
+                  <h4>Pedro Castillo</h4>
+                  <p>Destino: Punta Cana</p>
+                  <p>Presupuesto: $1,850</p>
+                </div>
+              </div>
+            </article>
+
+            <article class="kanban-column" data-column="Cotizando">
+              <h3>Cotizando</h3>
+              <div class="kanban-list">
+                <div class="kanban-card" draggable="true">
+                  <span class="kanban-tag">Cotizando</span>
+                  <h4>Ana Morales</h4>
+                  <p>Destino: Tokio</p>
+                  <p>Presupuesto: $4,900</p>
+                </div>
+                <div class="kanban-card" draggable="true">
+                  <span class="kanban-tag">Cotizando</span>
+                  <h4>Grupo Salinas</h4>
+                  <p>Destino: Cancún</p>
+                  <p>Presupuesto: $7,200</p>
+                </div>
+              </div>
+            </article>
+
+            <article class="kanban-column" data-column="Seguimiento">
+              <h3>Seguimiento</h3>
+              <div class="kanban-list">
+                <div class="kanban-card" draggable="true">
+                  <span class="kanban-tag">Seguimiento</span>
+                  <h4>Laura Serrano</h4>
+                  <p>Destino: Madrid</p>
+                  <p>Presupuesto: $2,750</p>
+                </div>
+              </div>
+            </article>
+
+            <article class="kanban-column" data-column="Cerrado">
+              <h3>Cerrado</h3>
+              <div class="kanban-list">
+                <div class="kanban-card" draggable="true">
+                  <span class="kanban-tag">Cerrado</span>
+                  <h4>Diego Rojas</h4>
+                  <p>Destino: Nueva York</p>
+                  <p>Presupuesto: $3,100</p>
+                </div>
+              </div>
+            </article>
+          </div>
+        </section>
+      </main>
+    </div>
+  </div>
+  <script src="./shared.js"></script>
+  <script>
+    window.TravelAIDemo.initCRM();
+  </script>
+</body>
+</html>

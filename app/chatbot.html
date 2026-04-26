@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Chatbot IA | TravelAI Platform CODEX</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;700&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="../style.css">
+</head>
+<body class="app-body">
+  <div class="app-shell">
+    <header class="app-topbar">
+      <div class="brand-lockup">
+        <span class="brand-badge">TravelAI Platform</span>
+        <span class="brand-version">Chatbot IA</span>
+      </div>
+      <a href="./dashboard.html" class="secondary-button">Ir al dashboard</a>
+    </header>
+
+    <div class="app-layout">
+      <aside class="sidebar">
+        <div class="brand-mark">TravelAI CODEX</div>
+        <nav class="sidebar-nav">
+          <a href="./dashboard.html">Dashboard</a>
+          <a href="./chatbot.html" class="active">Chatbot IA</a>
+          <a href="./itinerario.html">Itinerarios</a>
+          <a href="./crm.html">CRM</a>
+          <a href="../index.html">Landing</a>
+        </nav>
+      </aside>
+
+      <main class="content-stack">
+        <section class="chat-panel">
+          <div class="panel-header">
+            <div>
+              <h2>Asistente de viajes</h2>
+              <p class="chat-subtitle">
+                Responde con Enter o usando el botón. Si no hay una API key real, entra en modo demo.
+              </p>
+            </div>
+          </div>
+
+          <div id="chatWindow" class="chat-window">
+            <article class="chat-message assistant">
+              <p>Hola, soy tu asistente de TravelAI. Puedo ayudarte a cotizar viajes, sugerir destinos o crear un itinerario rápido.</p>
+            </article>
+          </div>
+
+          <form id="chatForm" class="chat-form">
+            <div class="chat-input-row">
+              <input id="chatInput" type="text" placeholder="Escribe tu mensaje..." autocomplete="off">
+              <button class="action-button" type="submit">Enviar</button>
+            </div>
+            <p class="helper-text">Configuración actual: modelo `claude-sonnet-4-20250514` con variable `ANTHROPIC_API_KEY`.</p>
+          </form>
+        </section>
+      </main>
+    </div>
+  </div>
+  <script src="./shared.js"></script>
+  <script>
+    window.TravelAIDemo.initChatbot();
+  </script>
+</body>
+</html>
