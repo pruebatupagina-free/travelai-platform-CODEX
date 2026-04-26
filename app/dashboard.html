@@ -6,16 +6,19 @@
   <title>Dashboard | TravelAI Platform CODEX</title>
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;700&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;700&family=Sora:wght@500;600;700;800&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="../style.css">
   <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
 </head>
 <body class="app-body">
+  <div class="aurora aurora-one"></div>
+  <div class="aurora aurora-two"></div>
+
   <div class="app-shell">
     <header class="app-topbar">
       <div class="brand-lockup">
         <span class="brand-badge">TravelAI Platform</span>
-        <span class="brand-version">Demo dashboard</span>
+        <span class="brand-version">Executive demo</span>
       </div>
       <a href="../index.html" class="secondary-button">Volver al sitio</a>
     </header>
@@ -32,11 +35,28 @@
         </nav>
         <div class="sidebar-note">
           <strong>Modo demo</strong>
-          <p>Los datos son mock y están listos para presentar o extender con backend real.</p>
+          <p>Look premium, datos mock. El proyecto sigue listo para conectarse a backend real.</p>
         </div>
       </aside>
 
       <main class="content-stack">
+        <section class="hero-dashboard">
+          <div>
+            <p class="eyebrow">Vista ejecutiva</p>
+            <h1 class="dashboard-title">Tu agencia operando con una capa visual mucho más seria</h1>
+            <p class="hero-text">
+              Priorizamos claridad, densidad de información y una superficie visual que se sienta de producto,
+              no de panel genérico.
+            </p>
+          </div>
+          <div class="spotlight-card">
+            <span class="spotlight-label">Spotlight</span>
+            <strong>María Pérez</strong>
+            <p>Japón, 9 días, USD 4,200. Lead caliente con itinerario enviado y seguimiento recomendado hoy.</p>
+            <a href="./crm.html" class="ghost-button">Abrir en CRM</a>
+          </div>
+        </section>
+
         <section class="metrics-grid">
           <article class="metric-card">
             <strong>Consultas hoy</strong>
@@ -61,17 +81,18 @@
         </section>
 
         <section class="dashboard-grid">
-          <div class="chart-panel">
+          <div class="chart-panel tall-panel">
             <div class="panel-header">
               <div>
                 <h2>Consultas de la semana</h2>
-                <p class="panel-subtitle">Actividad entrante por día</p>
+                <p class="panel-subtitle">Tendencia del canal comercial con un tratamiento visual más limpio.</p>
               </div>
+              <span class="signal-badge">+11% semanal</span>
             </div>
-            <canvas id="weeklyChart" height="140"></canvas>
+            <canvas id="weeklyChart" height="170"></canvas>
           </div>
 
-          <div class="panel" id="configuracion">
+          <div class="panel stack-panel" id="configuracion">
             <div class="panel-header">
               <div>
                 <h2>Estado operativo</h2>
@@ -89,6 +110,10 @@
             <div class="mini-card">
               <span>Tiempo promedio de respuesta</span>
               <strong>2m 14s</strong>
+            </div>
+            <div class="mini-card">
+              <span>Equipo conectado</span>
+              <strong>6 agentes</strong>
             </div>
           </div>
         </section>
